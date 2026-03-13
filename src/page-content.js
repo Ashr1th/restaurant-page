@@ -1,0 +1,14 @@
+const mainDiv = document.querySelector("#content");
+const image = document.createElement("img");
+image.classList.add("image");
+image.src = "./restimg.jpeg";
+image.alt = "This is rest img";
+const heading = document.createElement("h1");
+heading.classList.add("manHeading");
+heading.textContent = "This is rest heading";
+mainDiv.appendChild(heading);
+mainDiv.appendChild(image);
+const paragraph = document.createElement("p");
+paragraph.classList.add("para");
+paragraph.textContent = "It's a good restautent";
+mainDiv.appendChild(paragraph);
